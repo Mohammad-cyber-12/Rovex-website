@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rovex | Parts and care for Range Rover, Defender and Jaguar</title>
+<meta name="claude:search" content="A simple luxury one-page website for Rovex, a Lebanese business offering Range Rover, Defender and Jaguar parts and garage maintenance. It presents both services and gives phone, WhatsApp and email contact. Black, emerald and gold styling.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Work+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fcfcfa;--ink:#10231b;--soft:#526159;--brass:#a58a52;--green:#10352a;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a14;--ink:#f0eee6;--soft:#aab5ae;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1a14;--ink:#f0eee6;--soft:#aab5ae;color-scheme:dark}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:300 1.05rem/1.8 "Work Sans",system-ui,sans-serif}
+h1,h2,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit}
+.w{max-width:62rem;margin:auto;padding-left:1.5rem;padding-right:1.5rem}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.5rem;padding-bottom:1.5rem}
+.logo{font-size:2rem;letter-spacing:.3em}
+nav div{display:flex;gap:1.8rem}
+nav a{text-decoration:none}
+.photo{display:block;width:100%;max-width:90rem;margin:auto;height:clamp(16rem,70vh,40rem);object-fit:cover;object-position:center 60%}
+.hero{text-align:center;padding-top:4rem;padding-bottom:5rem}
+h1{font-size:clamp(2.8rem,8vw,5.5rem);max-width:13ch;margin:auto}
+.hero:after{content:"";display:block;width:5rem;height:1px;background:var(--brass);margin:3rem auto 0}
+.hero p{max-width:32rem;margin:2rem auto;color:var(--soft)}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:.9rem 2rem;margin:.3rem;border:1px solid var(--brass)}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2rem 4rem;padding-top:4rem;padding-bottom:4rem;border-top:1px solid #a58a5266}
+h2{font-size:2.6rem}
+section p{color:var(--soft)}
+.contact{background:var(--green);color:#fff;text-align:center;padding-top:5rem;padding-bottom:5rem;margin-top:3rem}
+.contact a.big{display:block;font:400 clamp(1.4rem,4vw,2.2rem) "Cormorant Garamond",Georgia,serif;margin:.8rem 0;overflow-wrap:anywhere}
+.contact .btn{background:#fff;color:#10352a}
+footer{padding-top:2rem;padding-bottom:2rem;font-size:.85rem;color:var(--soft)}
+.bg{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:max(36rem,90vh);color:#fff;background:#10201a}
+.bg .photo{position:absolute;inset:0;width:100%;height:100%;max-width:none;z-index:-2;object-position:center 40%}
+.bg:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0000 25%,#000a 65%,#000d)}
+.bg .hero{padding-top:8rem;padding-bottom:3rem}.bg .hero:after{display:none}
+.bg .hero p,.bg section p{color:#fff}.bg section{border:0;width:100%}
+h1,.bg h2{text-shadow:0 2px 14px #0009}
+.btn{position:relative;overflow:hidden;cursor:pointer;margin-top:1rem;transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.btn:after{content:" →";display:inline-block;margin-left:.5rem;transition:transform .25s}
+.btn:before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;transform:skewX(-20deg);background:linear-gradient(90deg,#0000,#fff6,#0000);transition:left .5s}
+.btn:hover,.btn:focus-visible{transform:translateY(-4px);box-shadow:0 .8rem 1.5rem #0006;background:#a58a52;color:#10201a}
+.btn:hover:before{left:130%}.btn:hover:after{transform:translateX(6px)}
+.btn:active{transform:scale(.95)}
+.ghost{background:transparent}
+nav a{border-bottom:2px solid transparent;transition:border-color .25s}nav a:hover{border-color:#a58a52}
+@media(prefers-reduced-motion:reduce){.btn,.btn:before,.btn:after{transition:none}}
+:root,:root[data-theme],:root:not([data-theme="light"]){--bg:#050807;--ink:#f1efe9;--soft:#b9c2bf;--brass:#d2a467;--green:#06483d;color-scheme:dark}
+#brand{width:8rem;height:8rem;border-radius:50%;box-shadow:0 0 2rem #19b89a66}
+h2{color:var(--brass)}
+section{border-top-color:#d2a46766}
+.btn{background:linear-gradient(135deg,#0a6f5c,#043b32);border-color:#d2a467;color:#fff}
+.btn:hover,.btn:focus-visible{background:linear-gradient(135deg,#f0c98d,#b98748);color:#06120f}
+.ghost{background:#0008}
+.contact{background:radial-gradient(circle at 50% 0,#0a6f5c,#021a16 75%);border-top:2px solid var(--brass)}
+.contact .btn{background:#d2a467;color:#06120f}
+#hours{display:grid;grid-template-columns:auto auto;justify-content:start;gap:.5rem 2rem;margin-bottom:1.5rem}
+#hours dt{color:var(--brass)}
+@media(max-width:36rem){nav{justify-content:center}#brand{width:7rem;height:7rem}}
+</style>
+</head>
+<body>
+<nav class="w"><img id="brand" src="logo.webp" alt="Rovex, Range Rover and Jaguar parts. Beyond performance"><div><a href="#parts">Parts</a><a href="#garage">Garage</a><a href="#location">Location</a><a href="#contact">Contact</a></div></nav>
+<main>
+<div class="bg hb"><img class="photo" src="rangerover.jpg" alt="Black Range Rover Sport driving on a wet road beside snow"><div class="w hero"><h1>Range Rover, Defender and Jaguar, in expert hands</h1><p>Parts and maintenance from one business in Lebanon.</p><a class="btn" href="https://wa.me/96178777826" target="_blank" rel="noopener">Message us on WhatsApp</a><a class="btn ghost" href="tel:+96178777826">Call now</a></div></div>
+<section class="w" id="parts"><h2>Parts</h2><p>Tell us your model and year, and send your chassis number. We’ll identify the part that fits your Range Rover, Defender or Jaguar.<br><a class="btn" href="https://wa.me/96178777826?text=Hello%20Rovex%2C%20I%20need%20a%20part%20for%20" target="_blank" rel="noopener">Request a part</a></p></section>
+<div class="bg"><img class="photo" src="defender.jpg" alt="Land Rover Defender seen from the side on a gravel ridge"><section class="w" id="garage"><h2>Garage</h2><p>Servicing, diagnostics and repairs in our own workshop. The same team that sources your part can fit it.<br><a class="btn" href="https://wa.me/96178777826?text=Hello%20Rovex%2C%20I%20would%20like%20to%20book%20a%20service%20for%20" target="_blank" rel="noopener">Book a service</a></p></section></div>
+<section class="w" id="location"><h2>Visit our garage</h2><div><dl id="hours"><dt>Monday to Friday</dt><dd>9 am to 5 pm</dd><dt>Saturday</dt><dd>9 am to 1 pm</dd><dt>Sunday</dt><dd>Closed</dd></dl><p>Find us in Lebanon. Open the map for directions to our door.<br><a class="btn" href="https://maps.app.goo.gl/hoCDMghDJmtWiDTc7" target="_blank" rel="noopener">Get directions</a></p></div></section>
+<div class="contact" id="contact"><div class="w"><h2>Speak with us</h2>
+<a class="big" href="tel:+96178777826">+961 78 777 826</a>
+<a class="big" href="mailto:rovexauto07@gmail.com">rovexauto07@gmail.com</a>
+<a class="btn" href="tel:+96178777826">Call Rovex</a></div></div>
+</main>
+<footer class="w">© 2026 Rovex. An independent business, not affiliated with or endorsed by Jaguar Land Rover.</footer>
+</body>
+</html>
